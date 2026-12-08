@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Haunting of Hill House</title>
+
+    <style>
+      body {
+        max-width: 80%;
+        padding: 5px 10px;
+        margin: 0 auto;
+        background: linear-gradient(
+          109.6deg,
+          rgb(36, 45, 57) 11.2%,
+          rgb(16, 37, 60) 51.2%,
+          rgb(0, 0, 0) 98.6%
+        );
+      }
+
+      h1 {
+        color: white;
+        text-align: center;
+      }
+
+      h2 {
+        color: white;
+        text-align: center;
+      }
+
+      h3 {
+        color: white;
+        text-align: center;
+      }
+
+      .novel-color {
+        color: rgb(164, 30, 30);
+      }
+
+      .book-cover {
+        display: block;
+        margin: 0 auto;
+        border-radius: 10px;
+      }
+
+      p {
+        color: white;
+        line-height: 1.5em;
+      }
+
+      .character-cards {
+        text-align: center;
+        padding-bottom: 80px;
+      }
+
+      .character-cards p {
+        font-size: 25px;
+      }
+
+      #character-description {
+        font-size: 18px;
+      }
+
+      .indv-card {
+        border: 2px solid rgb(164, 30, 30);
+        border-radius: 30px;
+        margin-top: 25px;
+        padding: 20px;
+      }
+
+      .indv-card img {
+        padding: 20px;
+        border-radius: 50px;
+      }
+
+      .indv-card h3 {
+        text-decoration: underline;
+        margin: 0;
+      }
+
+      ul {
+        display: block;
+        margin: 0 auto;
+        padding: 30px;
+        list-style: none;
+        max-width: 70%;
+        border: 5px solid rgb(164, 30, 30);
+        border-radius: 20px;
+      }
+
+      li {
+        color: white;
+        text-align: center;
+      }
+
+      .list-container {
+        padding: 20px;
+      }
+
+      .list-container img {
+        border-radius: 20px;
+      }
+
+      .list-container a {
+        color: white;
+        text-decoration: underline;
+      }
+
+      .list-container a:hover {
+        text-decoration: none;
+        cursor: pointer;
+      }
+
+      .favorite-movies a {
+        color: white;
+        text-decoration: underline;
+      }
+
+      .favorite-movies a:hover {
+        text-decoration: none;
+      }
+
+      .favorite-movies li {
+        padding: 7px;
+      }
+
+      .movies-by-mike-flanagan h2 {
+        margin: 100px auto 25px auto;
+      }
+
+      .more-info-button {
+        padding-top: 25px;
+        text-align: center;
+      }
+
+      button {
+        display: block;
+        margin: 0 auto;
+        border: 1px solid rgb(164, 30, 30);
+        border-radius: 15px;
+        padding: 15px 20px;
+        font-size: 18px;
+        font-weight: bold;
+        color: white;
+        background: rgb(164, 30, 30);
+        box-shadow: 5px 5px 5px rgb(65, 6, 6);
+        transition: all 200ms ease-in-out;
+      }
+
+      button:hover {
+        background: transparent;
+        color: rgb(164, 30, 30);
+      }
+
+      .footer {
+        text-align: center;
+        padding: 60px 0;
+      }
+
+      .credits {
+        padding-top: 50px;
+        font-size: 13px;
+        transition: all 200ms ease-in-out;
+      }
+
+      .credits a {
+        color: rgb(164, 30, 30);
+        text-decoration: none;
+      }
+
+      .credits a:hover {
+        color: grey;
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>The Haunting of Hill House</h1>
+    <h2>Mike Flanagan</h2>
+    <h3>
+      Based on the <span class="novel-color"><em>novel</em></span> by Shirley
+      Jackson
+    </h3>
+    <a
+      href="https://www.barnesandnoble.com/w/the-haunting-of-hill-house-shirley-jackson/1100285791"
+      target="_blank"
+      ><img
+        src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/893/original/sj-book-cover.jpeg?1795027277"
+        alt="Shirley Jackson's - The Haunting of Hill House novel cover"
+        height="300px"
+        class="book-cover"
+    /></a>
+
+    <br />
+    <hr />
+
+    <p>
+      The Haunting of Hill House is a supernatural horror story about a
+      notoriously haunted mansion and the psychological and paranormal toll it
+      takes on the people inside. <br />
+      Most famously told as a Netflix series created by Mike Flanagan and
+      loosely adapted from Shirley Jackson’s 1959 gothic novel.
+    </p>
+
+    <hr />
+
+    <br /><br />
+
+    <div class="character-cards">
+      <p>Some characters in the tv show include:</p>
+
+      <div class="steven-info indv-card">
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/905/original/steven.jpg?1795029800"
+          alt="steven-crain"
+          height="200px"
+          width="200px"
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/894/original/young-steven.gif?1795028311"
+          alt="young-steven-crain"
+          height="200px"
+          width="200px"
+        />
+        <div>
+          <h3>Steven Crain</h3>
+          <p id="character-description">
+            Steven Crain is the eldest of the siblings in the show. His
+            character was named after director
+            <strong>Steven Spielberg</strong>!
+          </p>
+        </div>
+      </div>
+
+      <div class="shirley-info indv-card">
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/895/original/shirley.jpg?1795028395"
+          alt="shirley-crain"
+          height="200px"
+          width="200px"
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/896/original/young-shirley.jpg?1795028492"
+          alt="young-shirley-crain"
+          height="200px"
+          width="200px"
+        />
+
+        <div>
+          <h3>Shirley Crain Harris</h3>
+          <p id="character-description">
+            Shirley Crain Harris was named as a direct tribute to the author of
+            the book, <strong>Shirley Jackson</strong>.
+          </p>
+        </div>
+      </div>
+
+      <div class="theo-info indv-card">
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/897/original/theo.jpg?1795028583"
+          alt="theo-crain"
+          height="200px"
+          width="200px"
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/898/original/young-theo.jpg?1795028647"
+          alt="young-theo-crain"
+          height="200px"
+          width="200px"
+        />
+
+        <div>
+          <h3>Theodora "Theo" Crain</h3>
+          <p id="character-description">
+            Theodora Crain works as a child psychologist and is played by
+            <strong>Kate Siegel</strong>, who is in a few other Mike Flanagan
+            films.
+          </p>
+        </div>
+      </div>
+
+      <div class="luke-info indv-card">
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/899/original/luke.jpg?1795028754"
+          alt="luke-crain"
+          height="200px"
+          width="250px"
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/900/original/young-luke.jpg?1795028793"
+          alt="young-luke-crain"
+          height="200px"
+          width="200px"
+        />
+
+        <div>
+          <h3>Luke Crain</h3>
+          <p id="character-description">
+            Luke Crain is twin to Eleanor Crain. He was born 90 seconds before
+            her.
+          </p>
+        </div>
+      </div>
+
+      <div class="nell-info indv-card">
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/892/original/nell-dancing.gif?1795026982"
+          alt="nell-crain"
+          height="200px"
+          width="200px"
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/901/original/young-nell.jpg?1795028880"
+          alt="young-nell-crain"
+          height="200px"
+          width="250px"
+        />
+
+        <div>
+          <h3>Eleanor "Nell" Crain</h3>
+          <p id="character-description">
+            Luke's twin sister, Eleanor Crain, is the youngest of the Crain
+            siblings.
+          </p>
+        </div>
+      </div>
+
+      <div class="parents-info indv-card">
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/902/original/olivia.jpg?1795029075"
+          alt="olivia-crain"
+          height="300px"
+          width="300px"
+        />
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/903/original/hugh.jpg?1795029144"
+          alt="hugh-crain"
+          height="300px"
+          width="200px"
+        />
+
+        <div>
+          <h3>Olivia & Hugh Crain</h3>
+          <p id="character-description">
+            Parents to Steven, Shirley, Theo, Luke, and Nell. The character
+            Olivia Crain actually did not exist in Shirley Jackson's original
+            1959 novel, she was created exclusively for the Mike Flanagan
+            series. <br />
+            Hugh Crain's character was in the novel, though his personality was
+            completely flipped for the tv series.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="shows-by-mike-flanagan">
+      <h2>Other Shows by Mike Flanagan</h2>
+
+      <ul>
+        <li class="list-container">
+          <p>
+            <a
+              href="https://www.google.com/search?q=the+haunting+of+bly+manor&oq=the+haunting+of+bly+manor&gs_lcrp=EgZjaHJvbWUqBwgAEAAYjwIyBwgAEAAYjwIyDwgBEC4YFBiHAhixAxiABDIPCAIQABgUGIcCGIAEGLQHMgoIAxAuGIAEGLQHMgoIBBAAGIAEGLQHMgoIBRAAGIAEGLQHMgoIBhAAGIAEGLQHMgoIBxAuGIAEGLQHMgoICBAAGIAEGLQHMgoICRAAGIAEGLQH0gEJNDQyOWowajE1qAIIsAIB8QUAXGZ1RbpjBw&sourceid=chrome&source=chrome.rb&ie=UTF-8"
+              target="_blank"
+              >The Haunting of Bly Manor</a
+            >
+          </p>
+          <img
+            src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/907/original/huanting-of-bly-manor.jpeg?1795031173s"
+            alt="Haunting of Bly Manor"
+            width="200px"
+            height="200px"
+            class="show-images"
+          />
+        </li>
+        <li class="list-container">
+          <p>
+            <a
+              href="https://www.google.com/search?q=midnight+mass&sca_esv=7b4791294060d062&sxsrf=AKL5yDgUDltWSCj8KZmIyREtzUteVxgj7Q%3A1795035768804&ei=eBL-aoLVMJy1qtsP9LWr-Q4&biw=1200&bih=880&uact=5&oq=midnight+mass&gs_lp=Egxnd3Mtd2l6LXNlcnAiDW1pZG5pZ2h0IG1hc3MyChAjGPAFGMkCGCcyChAjGMkCGPAFGCcyDRAuGIAEGIoFGEMYsQMyCBAAGIAEGLEDMgoQABiABBgUGIcCMgoQABiABBgUGIcCMgoQABiABBiKBRhDMgoQLhiABBiKBRhDMggQABiABBixAzIKEAAYgAQYigUYQzIcEC4YgAQYigUYQxixAxiXBRjcBBjeBBjgBNgBAUiODlAAWKINcAB4AZABAJgBqQGgAYEJqgEEMTAuM7gBA8gBAPgBAZgCDaAC_gnCAgQQIxgnwgINEAAYgAQYigUYQxi0B8ICEBAuGIAEGIoFGEMYsQMYgwHCAg4QABiABBiKBRixAxiDAcICCBAuGIAEGLQHwgINEAAYgAQYigUYQxixA8ICCxAuGIAEGMcBGK8BwgIIEC4YgAQYsQPCAgUQABiABMICBRAuGIAEmAMAugYGCAEQARgUkgcEMTAuM6AHqPIBsgcEMTAuM7gH_gnCBwYyLTEyLjHIBz-ACAE&sclient=gws-wiz-serp"
+              target="_blank"
+              >Midnight Mass</a
+            >
+          </p>
+          <img
+            src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/908/original/midnight-mass.jpeg?1795031323"
+            alt="Midnight Mass"
+            width="200px"
+            height="200px"
+            class="show-images"
+          />
+        </li>
+        <li class="list-container">
+          <p>
+            <a
+              href="https://www.google.com/search?q=the+midnight+club&sca_esv=7b4791294060d062&biw=1200&bih=880&sxsrf=AKL5yDjpmNiF_Tkm9OTf2OVtwNWMWB4tKw%3A1795035815618&ei=pxL-apeZJeOtqtsP_Nua6Q8&gs_ssp=eJzj4tVP1zc0zMqrNCvJNkwyYPQSLMlIVcjNTMnLTM8oUUjOKU0CALmyCz8&oq=the+midnight+club&gs_lp=Egxnd3Mtd2l6LXNlcnAiEXRoZSBtaWRuaWdodCBjbHViKg0IARiABBiKBRhDGLEDMgoQIxjJAhjwBRgnMg0QLhiABBiKBRhDGLEDMgoQABiABBiKBRhDMgoQABiABBiKBRhDMgoQABiABBiKBRhDMgUQLhiABDIFEC4YgAQyCBAAGIAEGLQHMgUQABiABDIFEAAYgAQyHBAuGIAEGIoFGEMYsQMYlwUY3AQY3gQY4ATYAQFIthFQ0ARY0AZwAXgBkAEAmAGRAaABmQOqAQMzLjG4AQHIAQD4AQGYAgSgAt8LwgIKEAAYRxjWBBiwA8ICDRAAGIAEGIoFGEMYsAPCAg4QABjkAhjWBBiwA9gBAcICFxAuGNwGGLgGGNoGGNgCGMgDGLAD2AEBwgINECMY8AUYyQIYsAIYJ8ICChAuGIAEGA0YsQPCAgYQABgHGB7CAgcQABiABBgNwgIHEC4YgAQYDcICGRAuGIAEGA0YsQMYlwUY3AQY3gQY4ATYAQGYAwCIBgGQBhO6BgYIARABGAmSBwcyLjEuNy0xoAemNbIHAzEuMbgH_AHCBwUwLjEuM8gHFYAIAQ&sclient=gws-wiz-serp"
+              target="_blank"
+              >The Midnight Club</a
+            >
+          </p>
+          <img
+            src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/909/original/the-midnight-club.jpeg?1795031497"
+            alt="The Midnight Club"
+            width="200px"
+            height="200px"
+            class="show-images"
+          />
+        </li>
+        <li class="list-container">
+          <p>
+            <a
+              href="https://www.google.com/search?q=the+fall+of+the+house+of+usher+miniseries&biw=1200&bih=880&sca_esv=7b4791294060d062&sxsrf=AKL5yDgbjS3UIQ2QbOuD5uwNrj6I93tjdA%3A1795035819917&ei=qxL-aq7CN6K6qtsP4OS14QY&gs_ssp=eJzj4tVP1zc0LMrOqTAxNUozYPTSLMlIVUhLzMlRyE9TALEz8kuLU0Gc0uKM1CKF3My8zOLUoszUYgAg4xPT&oq=the+fall+of&gs_lp=Egxnd3Mtd2l6LXNlcnAiC3RoZSBmYWxsIG9mKg0IABiABBiKBRhDGLQHMg0QLhiABBiKBRhDGLQHMhAQABiABBgUGIcCGLEDGLQHMg0QLhiABBgUGIcCGLQHMg0QABiABBiKBRhDGLQHMgUQABiABDIIEAAYgAQYtAcyBRAAGIAEMggQLhiABBixAzIIEAAYgAQYtAcyDRAAGIAEGIoFGEMYtAcyHBAuGIAEGIoFGEMYtAcYlwUY3AQY3gQY4ATYAQFIzCJQwAZYtRlwAngBkAEBmAGnAaABtAmqAQM5LjO4AQHIAQD4AQGYAg2gAo8JqAISwgIHECMY6gIYJ8ICBxAuGOoCGCfCAg0QIxjJAhjwBRjqAhgnwgIZEC4YgAQYigUYQxjnBhjIAxjqAhi0AtgBAcICHBAuGIAEGIoFGEMYtAcY5wYYyAMY6gIYtALYAQHCAgQQIxgnwgIEEC4YJ8ICChAjGMkCGPAFGCfCAgoQABiABBiKBRhDwgIKEC4YgAQYigUYQ8ICChAuGIAEGBQYhwLCAgoQIxjwBRjJAhgnwgIREC4YgAQYigUYsQMYgwEYtAfCAggQLhiABBi0B8ICEBAAGIAEGIoFGEMYsQMYtAfCAg4QLhiABBixAxiDARi0B8ICBxAuGIAEGArCAgcQABiABBgKwgIWEC4YgAQYChiXBRjcBBjeBBjgBNgBAZgDCvEF0q3NpF9OWRe6BgYIARABGAiSBwM3LjagB4TTAbIHAzUuNrgH_AjCBwgwLjEuMTEuMcgHRIAIAQ&sclient=gws-wiz-serp"
+              target="_blank"
+              >The Fall of the House of Usher</a
+            >
+          </p>
+          <img
+            src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/910/original/house_of_usher.jpeg?1795031615"
+            alt="The Fall of the House of Usher"
+            width="200px"
+            height="200px"
+            class="show-images"
+          />
+        </li>
+        <li class="list-container">
+          <p>
+            <a
+              href="https://www.google.com/search?q=carrie+2026&biw=1200&bih=880&sca_esv=7b4791294060d062&sxsrf=AKL5yDgIKWtYDqPHN0MTa555GEG3tSRM7g%3A1795035883127&ei=6xL-aoKpB7ayqtsP-ILEwQQ&uact=5&oq=carrie+2026&gs_lp=Egxnd3Mtd2l6LXNlcnAiC2NhcnJpZSAyMDI2MgoQIxjwBRjJAhgnMg0QLhiABBiKBRhDGLEDMg0QABiABBiKBRhDGLEDMgUQABiABDIKEAAYgAQYigUYQzIKEAAYgAQYigUYQzIFEAAYgAQyBRAAGIAEMgoQABiABBiKBRhDMgUQABiABDIcEC4YgAQYigUYQxixAxiXBRjcBBjeBBjgBNgBAUi4FVDqC1iuFHADeAGQAQCYAYEBoAH_AaoBAzIuMbgBA8gBAPgBAZgCBqACqQLCAgoQABhHGNYEGLADwgINEAAYgAQYigUYQxiwA8ICDhAAGOQCGNYEGLAD2AEBwgIXEC4Y3AYYuAYY2gYY2AIYyAMYsAPYAQHCAgoQIxjJAhjwBRgnwgIIEC4YgAQYsQOYAwCIBgGQBhO6BgYIARABGAmSBwM1LjGgB74isgcDMi4xuAeWAsIHBTAuMS41yAcegAgB&sclient=gws-wiz-serp"
+              target="_blank"
+              >and his newest one: Carrie</a
+            >
+          </p>
+          <img
+            src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/181/911/original/carrie.jpg?1795031751"
+            alt="Carrie"
+            width="250"
+            height="200px"
+            class="show-images"
+          />
+        </li>
+      </ul>
+    </div>
+
+    <div class="movies-by-mike-flanagan">
+      <h2>Some of my favorite movies by Mike Flanagan</h2>
+      <ul class="favorite-movies">
+        <li>
+          <a
+            href="https://www.google.com/search?q=oculus+%28film%29&sca_esv=5a299eb539894d3b&sxsrf=AKL5yDgyHKrwLneaZgMMXZGxlaanS6ZzUg%3A1795031866229&ei=OgP-avC1DdSpmtkPiZiMyQg&biw=1200&bih=880&gs_ssp=eJzj4tLP1TfIs0wqMzU2YPTizU8uzSktVtBIy8zJ1QQAbkQIMw&oq=oculus&gs_lp=Egxnd3Mtd2l6LXNlcnAiBm9jdWx1cyoLCAAYgAQYigUYkQIyCxAuGIAEGIoFGJECMg0QLhiABBiKBRhDGLQHMg0QABiABBiKBRhDGLEDMgsQABiABBiKBRiRAjINEAAYgAQYigUYQxixAzIKEAAYgAQYigUYQzIKEAAYgAQYigUYQzIKEAAYgAQYigUYQzILEAAYgAQYsQMYgwEyCBAAGIAEGLEDMhoQLhiABBiKBRiRAhiXBRjcBBjeBBjgBNgBAUiNLlDlFFinHXADeAGQAQCYAasBoAGtBaoBAzMuM7gBAcgBAPgBAZgCCaAC6QXCAgoQABhHGNYEGLADwgIOEAAY5AIY1gQYsAPYAQHCAhcQLhjcBhi4BhjaBhjYAhjIAxiwA9gBAcICBBAjGCfCAgoQLhiABBiKBRhDwgIIEC4YgAQYsQPCAg0QABiABBgUGIcCGLQHmAMAiAYBkAYPugYGCAEQARgJkgcDNi4zoAf-RbIHAzMuM7gH2wXCBwUwLjEuOMgHKYAIAQ&sclient=gws-wiz-serp"
+            target="_blank"
+            >Oculus</a
+          >
+        </li>
+        <li>
+          <a
+            href="https://www.google.com/search?q=hush+2016&sca_esv=5a299eb539894d3b&biw=1200&bih=880&sxsrf=AKL5yDgrVi94oMyICHl7JWWlMI_hrAFoEQ%3A1795032293846&ei=5QT-auKTM4etqtsPtseIsQs&gs_ssp=eJzj4tVP1zc0TKqsSrFIMjMwYPTizCgtzlAwMjA0AwBlHAcd&oq=hush&gs_lp=Egxnd3Mtd2l6LXNlcnAiBGh1c2gqDQgAGIAEGIoFGEMYsQMyDRAuGIAEGIoFGEMYsQMyDRAAGIAEGIoFGEMYsQMyChAAGIAEGIoFGEMyCBAAGIAEGLEDMgUQLhiABDIIEAAYgAQYtAcyChAAGIAEGIoFGEMyChAAGIAEGIoFGEMyCxAuGIAEGMcBGK8BMgUQLhiABDIcEC4YgAQYigUYQxixAxiXBRjcBBjeBBjgBNgBAUjJEVAAWIIEcAB4AZABAJgBoQGgAdIDqgEDMi4yuAEByAEA-AEBmAIEoAKABMICBBAjGCfCAg0QIxjwBRieBhiiBxgnwgIKEC4YgAQYigUYQ8ICDRAAGIAEGIoFGEMYtAfCAhAQLhiABBgUGIcCGLEDGIMBwgILEC4YgAQYsQMYgwHCAgoQABiABBgUGIcCwgIIEC4YgAQYtAfCAhkQLhiABBiKBRhDGJcFGNwEGN4EGOAE2AEBwgIIEC4YgAQYsQOYAwC6BgYIARABGBSSBwMyLjKgB6VRsgcDMi4yuAeABMIHBTItMy4xyAcWgAgB&sclient=gws-wiz-serp"
+            target="_blank"
+            >Hush</a
+          >
+        </li>
+        <li>
+          <a
+            href="https://www.google.com/search?q=gerald%27s+game&biw=1200&bih=880&sca_esv=5a299eb539894d3b&sxsrf=AKL5yDjBi1jivMVsmsUoiQmbU1BzaNf8iw%3A1795032320150&ei=AAX-aozVCMewqtsPyb2DqQw&gs_ssp=eJzj4tVP1zc0TDZNMi6xNLA0YPTiTU8tSsxJUS9WSE_MTQUAfwYIzQ&oq=geralds+gme&gs_lp=Egxnd3Mtd2l6LXNlcnAiC2dlcmFsZHMgZ21lKg4IABiABBiKBRiRAhixAzIOEC4YgAQYigUYkQIYsQMyCxAAGIAEGIoFGJECMgsQABiABBiKBRiRAjILEAAYgAQYigUYkQIyCxAAGIAEGIoFGJECMgkQLhiABBgKGAsyCRAAGIAEGAoYCzIJEAAYgAQYChgLMgkQABiABBgKGAsyCRAAGIAEGAoYCzIdEC4YgAQYigUYkQIYsQMYlwUY3AQY3gQY4ATYAQFIoyFQAFjcE3ABeAGQAQCYAZMBoAGACaoBAzguNLgBAcgBAPgBAZgCDaAChgrCAgQQIxgnwgIKECMYyQIY8AUYJ8ICChAuGIAEGIoFGEPCAgoQABiABBiKBRhDwgINECMYogcYngYY8AUYJ8ICDRAuGIAEGIoFGEMYsQPCAgoQABiABBgUGIcCwgIIEAAYgAQYsQPCAg0QABiABBgUGIcCGLEDwgIIEC4YgAQYsQPCAgsQLhiABBjHARivAcICGRAuGIAEGIoFGEMYlwUY3AQY3gQY4ATYAQHCAg0QABiABBgUGIcCGLQHwgIIEAAYgAQYtAfCAgsQLhiABBixAxiDAcICHBAuGIAEGIoFGEMYsQMYlwUY3AQY3gQY4ATYAQHCAgcQLhiABBgKwgIFEAAYgATCAgUQLhiABMICBxAAGIAEGArCAhcQLhiABBixAxiXBRjcBBjeBBjgBNgBAZgDALoGBggBEAEYFJIHAzguNaAHtPYBsgcDNy41uAf5CcIHBDItMTPIB0GACAE&sclient=gws-wiz-serp"
+            target="_blank"
+            >Gerald's Game</a
+          >
+        </li>
+        <li>
+          <a
+            href="https://www.google.com/search?q=doctor+sleep&biw=1200&bih=880&sca_esv=5a299eb539894d3b&sxsrf=AKL5yDg4UCnDTk_tqzCuLAF1-pmvYUcM1g%3A1795032343011&ei=FwX-au8e0Keq2w_rw8TJCw&uact=5&oq=doctor+sleep&gs_lp=Egxnd3Mtd2l6LXNlcnAiDGRvY3RvciBzbGVlcDINEC4YgAQYigUYQxixAzINEAAYgAQYigUYQxixAzIKEAAYgAQYFBiHAjIFEAAYgAQyBRAAGIAEMgUQABiABDIKEAAYgAQYigUYQzIKEC4YgAQYigUYQzIIEAAYgAQYtAcyBRAAGIAEMhwQLhiABBiKBRhDGLEDGJcFGNwEGN4EGOAE2AEBSN1UUJpBWIpTcAJ4AZABAJgBkgGgAYUHqgEEMTEuMbgBA8gBAPgBAZgCDqACgwioAhHCAgoQABhHGNYEGLADwgINEAAYgAQYigUYQxiwA8ICDhAAGOQCGNYEGLAD2AEBwgIXEC4Y3AYYuAYY2gYY2AIYyAMYsAPYAQHCAgcQIxjqAhgnwgIHEC4Y6gIYJ8ICDRAjGPAFGMkCGOoCGCfCAg0QIxjJAhjwBRjqAhgnwgIZEC4YgAQYigUYQxjnBhjIAxjqAhi0AtgBAcICDRAuGMcBGK8BGI4FGCfCAgQQIxgnwgIQEC4YgAQYigUYQxixAxiDAcICCBAuGIAEGLQHwgILEAAYgAQYsQMYgwHCAggQLhiABBixA8ICDhAuGIAEGLEDGMcBGNEDwgIZEC4YgAQYigUYQxiXBRjcBBjeBBjgBNgBAcICDRAuGIAEGBQYhwIYsQPCAggQABiABBixA8ICDRAAGIAEGBQYhwIYsQOYAwrxBaFX9uoQeHe7iAYBkAYTugYGCAEQARgJkgcEMTIuMqAH8s0BsgcEMTAuMrgH8wfCBwYwLjMuMTHIB0CACAE&sclient=gws-wiz-serp"
+            target="_blank"
+            >Doctor Sleep</a
+          >
+        </li>
+      </ul>
+
+      <br /><br /><br />
+      <hr />
+      <p class="more-info-button">
+        For more information about Mike Flanagan movies click here:
+      </p>
+      <button class="flanaganMovies">Mike Flanagan Movies</button>
+    </div>
+
+    <div class="footer">
+      <p>Would you watch '<strong>The Haunting of Hill House</strong>'?</p>
+      <button class="vote-here">VOTE HERE</button>
+
+      <br />
+      <hr />
+      <br />
+      <br />
+
+      <div class="credits">
+        <p>
+          This page was built by
+          <a href="https://github.com/justineny">Justine Yglesias</a> and is
+          open-sourced on
+          <a href="https://github.com/justineny/Mike-Flanagan-Website"
+            >GitHub</a
+          >
+        </p>
+      </div>
+    </div>
+
+    <script>
+      let flanaganMoviesButton = document.querySelector(".flanaganMovies");
+      let voteHereButton = document.querySelector(".vote-here");
+
+      alert(" 📖 Click on the book to buy!");
+
+      function linkToMovies() {
+        window.location.href =
+          "https://www.google.com/search?q=mike+flanagan&oq=mike+flanagan&gs_lcrp=EgZjaHJvbWUqBwgAEAAYjwIyBwgAEAAYjwIyDwgBEC4YQxixAxiABBiKBTIGCAIQLhgnMgYIAxAjGCcyDwgEEAAYQxixAxiABBiKBTIKCAUQABixAxiABDIMCAYQABhDGIAEGIoFMgcIBxAAGI8CMgcICBAAGI8C0gEJMzYyMmowajE1qAIIsAIB8QXVKHIoSVEyJQ&sourceid=chrome&source=chrome.rb&ie=UTF-8";
+      }
+
+      function vote() {
+        let userAnswer = prompt(
+          "Would you watch 'The Haunting of Hill House'?",
+        );
+        userAnswer = userAnswer.toLowerCase();
+
+        if (userAnswer === "yes") {
+          voteHereButton.innerHTML = `You voted ${userAnswer}! 🍿`;
+        } else if (userAnswer === "no") {
+          voteHereButton.innerHTML = `You voted ${userAnswer}. You're missing out ☹️`;
+        }
+      }
+
+      flanaganMoviesButton.addEventListener("click", linkToMovies);
+      voteHereButton.addEventListener("click", vote);
+    </script>
+  </body>
+</html>
